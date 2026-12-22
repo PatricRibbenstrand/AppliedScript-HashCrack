@@ -31,3 +31,10 @@ Knäck en hashfil (din egen eller en partners):
 
     chmod +x crack-hash.sh
     ./crack-hash.sh my_passwords.txt
+
+## PWNED skärmpdump
+Av: Patric Ribbenstrand
+Datum: 2026-12-22
+
+Jag knäckte dina 10 lösenord, försök skydda dom bättre i framtiden! 
+![Pwned](pwned.png)
